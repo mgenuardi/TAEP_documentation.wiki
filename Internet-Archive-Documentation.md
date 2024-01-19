@@ -4,7 +4,7 @@ testing testing
 
 ![](http://dev-edison.rutgers.edu/wiki/2022wiki-omeka-management13.png)
 
-## Introduction to Thomas A. Edison Papers Internet Archive Collections
+## Introduction to TAEP Internet Archive Collections
 
 ### A. Why Internet Archive?
 Began to utilize Internet Archive (IA) in Fall 2019 as an effort to make the microfilm edition of the Thomas A. Edison Papers permanently accessible, ensuring a long-term repository for documents.
@@ -48,6 +48,11 @@ Preparing the documentation for upload to Internet Archive is dependent upon the
     * Motion Picture Catalog example: the PDFs had been previously scanned and prepared on RUCore, but we realized that most were scanned incorrectly. Therefore, before upload, the documents still required heavy quality checks using the legacy edition and editing.
     * Outside Repository (OREP) example: These PDFs were not yet created, so we needed to create them by identifying the filename(s) of the corresponding jpeg images and combining the images together. We also wanted to add descriptive introductions to the document comprised of jpeg images, so we had to work through multiple tests and examples before our computer science specialist was able to create a script to combine the text (word documents) and jpegs in a manner that the frame size and quality of the jpeg images and descriptive word documents were adequately combined. 
 2. State of the metadata: Are we creating a new metadata template or taking from what has already been written and expressed? Some considerations: 
+    * Document filename: (while it can be edited in upload if desired) archive.org automatically fills the filename of the document being uploaded as the archive.org URL
+    * Descriptive text: For the document description, options include creating a new text to introduce each document (Microfilm Collection), copy and pasting straight from the legacy description (Notebook Collection, OREP), or creating a new descriptive based on a spreadsheet export of existing metadata (Patents and Motion Picture Catalogs). 
+3. Internet Archive stipulations: Knowing that we want to create collections and not just upload individual documents, we look ahead to the requirements of a collection put forth by Internet archive:  
+> “Creating Collections - A Basic Guide” [https://help.archive.org/help/collections-a-basic-guide/](https://help.archive.org/help/collections-a-basic-guide/). This requires discussion for the basic decisions of identifiers and descriptions. 
+> The requirements and our TAEP decisions are tracked in this google sheet: [https://docs.google.com/spreadsheets/d/10cST73Q2t-3lsphsLLMMBc2XP05jI4cE3wjz7_N4HDk/edit#gid=0](https://docs.google.com/spreadsheets/d/10cST73Q2t-3lsphsLLMMBc2XP05jI4cE3wjz7_N4HDk/edit#gid=0).
 
 
 
