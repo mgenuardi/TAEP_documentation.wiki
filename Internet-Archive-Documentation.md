@@ -34,11 +34,20 @@ Internet Archive screenname: TAEP
 * URL can only be used once, as it is the main unique identifier
   * Much of the descriptive metadata and images/document PDFs can be edited or updated after upload
 * Sensitive Content Note
-  * Some of our collections contain outdated and potentially harmful content. We have attempted to guide users to the collection description to contextualize our documents. 
+  * Some of our collections contain outdated and potentially harmful content. When overtly relevant, we have added notes on each individual document to guide users back to the collection description where we have a brief statement and hope to contextualize the documents within the larger collection and within the historical importance and research value of the collection. 
+  * This work is ongoing and evolving. It's important to be aware that we could have to deal with sensitive and/or problematic material that we add to Internet Archive. 
 
 ***
 
 ## Instructions and Guidelines for Managing Collections on Internet Archive
+
+### Preparing Documents/Digital Objects
+Preparing the documentation for upload to Internet Archive is dependent upon the state of the collection. It is helpful to have an idea of the context and extent of the collection. Early process discussions include: 
+1. State of the digital object(s): In some cases, we have to create the digital object(s) before uploading, while in other cases the digital objects could be generally ready for upload.
+  * Notebook Collection example: The notebooks are a part of the microfilm collection, but we wanted to isolate the individual notebooks as opposed to the documents being part of the entire reel. Therefore, we extracted each individual notebook as a PDF from the PDF of the whole reel.
+  * Motion Picture Catalog example: the PDFs had been previously scanned and prepared on RUCore, but we realized that most were scanned incorrectly. Therefore, before upload, the documents still required heavy quality checks using the legacy edition and editing.
+  * Outside Repository (OREP) example: These PDFs were not yet created, so we needed to create them by identifying the filename(s) of the corresponding jpeg images and combining the images together. We also wanted to add descriptive introductions to the document comprised of jpeg images, so we had to work through multiple tests and examples before our computer science specialist was able to create a script to combine the text (word documents) and jpegs in a manner that the frame size and quality of the jpeg images and descriptive word documents were adequately combined. 
+2. State of the metadata: Are we creating a new metadata template or taking from what has already been written and expressed? Some considerations:
 
 
 
