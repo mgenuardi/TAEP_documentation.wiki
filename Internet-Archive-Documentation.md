@@ -36,3 +36,9 @@ Internet Archive screenname: TAEP
 * Sensitive Content Note
   * Some of our collections contain outdated and potentially harmful content. We have attempted to guide users to the collection description to contextualize our documents. 
 
+***
+
+## Instructions and Guidelines for Managing Collections on Internet Archive
+
+
+
