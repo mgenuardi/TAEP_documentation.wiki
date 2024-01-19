@@ -20,8 +20,7 @@ Internet Archive screenname: TAEP
 
 > 
 Internet Archive provided information about usernames, email, and account settings: [ https://help.archive.org/help/accounts-a-basic-guide/]( https://help.archive.org/help/accounts-a-basic-guide/)
-
-***
+> 
 
 
 ### 
