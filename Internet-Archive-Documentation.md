@@ -18,7 +18,7 @@ Internet Archive screenname: TAEP
 * This is the name that displays on the document and collection pages attributing the uploader. Easily changeable in account settings and does not affect email. 
 
 
-***
+> 
 Internet Archive provided information about usernames, email, and account settings: [ https://help.archive.org/help/accounts-a-basic-guide/]( https://help.archive.org/help/accounts-a-basic-guide/)
 
 ***
