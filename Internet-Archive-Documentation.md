@@ -34,5 +34,5 @@ Internet Archive screenname: TAEP
 * URL can only be used once, as it is the main unique identifier
 * * Much of the descriptive metadata and images/document PDFs can be edited or updated after upload
 * Sensitive Content Note
-** Some of our collections contain outdated and potentially harmful content. We have attempted to guide users to the collection description to contextualize our documents. 
+* * Some of our collections contain outdated and potentially harmful content. We have attempted to guide users to the collection description to contextualize our documents. 
 
