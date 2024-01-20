@@ -13,7 +13,9 @@ Began to utilize Internet Archive (IA) in Fall 2019 as an effort to make the mic
 
 ### B. Account and Login Info
 Email: mgenuardi@gmail.com
+
 Password: taeptaep
+
 Internet Archive screenname: TAEP
 * This is the name that displays on the document and collection pages attributing the uploader. Easily changeable in account settings and does not affect email. 
 
@@ -41,7 +43,7 @@ Internet Archive screenname: TAEP
 
 ## Instructions and Guidelines for Managing Collections on Internet Archive
 
-### Preparing Documents/Digital Objects
+### A. Preparing Documents/Digital Objects
 Preparing the documentation for upload to Internet Archive is dependent upon the state of the collection. It is helpful to have an idea of the context and extent of the collection. Early process discussions include:
 
 1. State of the digital object(s): In some cases, we have to create the digital object(s) before uploading, while in other cases the digital objects could be generally ready for upload.
@@ -61,7 +63,29 @@ Preparing the documentation for upload to Internet Archive is dependent upon the
 > Internal document - the requirements and our TAEP decisions are tracked in this google sheet: 
 [https://docs.google.com/spreadsheets/d/10cST73Q2t-3lsphsLLMMBc2XP05jI4cE3wjz7_N4HDk/edit#gid=0](https://docs.google.com/spreadsheets/d/10cST73Q2t-3lsphsLLMMBc2XP05jI4cE3wjz7_N4HDk/edit#gid=0)
 
+### B. Uploading Documents
 
+Internet Archive requires 50 items to be uploaded in order to create a collection. Therefore, digital objects must be uploaded individually first. The step-by-step instructions provided here assume a manual upload of one document at a time as opposed to bulk upload using an automated process. The instructions for that process are different, but the metadata profile is still relevant. 
+
+1. Click UPLOAD in the top right corner of the screen. On the next screen, click the green “Upload Files” button.
+
+***SCREENSHOT01 HERE***
+
+2. Next, choose the file to be uploaded. Files can be dragged and dropped into the gray square, or you can click the blue button to search for files. 
+
+***SCREENSHOT02 HERE***
+
+3. Adding the file will automatically bring you to the upload screen to fill metadata and set preferences. 
+
+***SCREENSHOT03 HERE***
+
+_Right hand of the screen: File Management_
+The gray half of the screen shows the file(s) being added. 
+For TAEP purposes, we are assuming only one file is being added.
+For TAEP purposes, file format has traditionally been a pre-prepared PDF. 
+
+_Left hand of the screen: Metadata and Options_
+The white box to the left of the uploading screen is where you populate metadata and edit upload preferences. Those fields starred in red are required (title, URL, description, subject tags, collection), and the others are optional.
 
 
 
