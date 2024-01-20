@@ -24,6 +24,7 @@ Internet Archive screenname: TAEP
 
 
 ### C. Notes and Terminology
+* "Internet Archive," "IA," and "archive.org" may be used interchangeably when referring to the digital repository
 * As we are discussing historical documentation that has been microfilmed, digitized, and created as digital objects, just a clarifying note that I try to refer to the document uploaded to Internet Archive as a digital object, but document and item may be used interchangeably. Also document and digital object can refer to one singular document, such as a Notebook or Motion Picture catalog, or as a PDF representing an entire collection, such as with the OREP material. 
 * Note that this document explains the manual process of uploading documents to Internet Archive. We have successfully done some bulk uploading and metadata editing through automated scripts and processes. The fundamentals of preparing the collection and assigning metadata still apply in both cases, but the processes will differ.
 
