@@ -56,7 +56,7 @@ Preparing the documentation for upload to Internet Archive is dependent upon the
 “Creating Collections - A Basic Guide” [https://help.archive.org/help/collections-a-basic-guide/](https://help.archive.org/help/collections-a-basic-guide/). 
 
 > Internal document - the requirements and our TAEP decisions are tracked in this google sheet: 
-[https://docs.google.com/spreadsheets/d/10cST73Q2t-3lsphsLLMMBc2XP05jI4cE3wjz7_N4HDk/edit#gid=0].
+[https://docs.google.com/spreadsheets/d/10cST73Q2t-3lsphsLLMMBc2XP05jI4cE3wjz7_N4HDk/edit#gid=0](https://docs.google.com/spreadsheets/d/10cST73Q2t-3lsphsLLMMBc2XP05jI4cE3wjz7_N4HDk/edit#gid=0)
 
 
 
