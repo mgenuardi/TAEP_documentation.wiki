@@ -80,11 +80,13 @@ Internet Archive requires 50 items to be uploaded in order to create a collectio
 ***SCREENSHOT03 HERE***
 
 _Right hand of the screen: File Management_
+
 The gray half of the screen shows the file(s) being added. 
 For TAEP purposes, we are assuming only one file is being added.
 For TAEP purposes, file format has traditionally been a pre-prepared PDF. 
 
 _Left hand of the screen: Metadata and Options_
+
 The white box to the left of the uploading screen is where you populate metadata and edit upload preferences. Those fields starred in red are required (title, URL, description, subject tags, collection), and the others are optional.
 
 
