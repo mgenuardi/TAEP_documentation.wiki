@@ -42,14 +42,17 @@ Internet Archive screenname: TAEP
 ## Instructions and Guidelines for Managing Collections on Internet Archive
 
 ### Preparing Documents/Digital Objects
-Preparing the documentation for upload to Internet Archive is dependent upon the state of the collection. It is helpful to have an idea of the context and extent of the collection. Early process discussions include: 
+Preparing the documentation for upload to Internet Archive is dependent upon the state of the collection. It is helpful to have an idea of the context and extent of the collection. Early process discussions include:
+
 1. State of the digital object(s): In some cases, we have to create the digital object(s) before uploading, while in other cases the digital objects could be generally ready for upload.
     * Notebook Collection example: The notebooks are a part of the microfilm collection, but we wanted to isolate the individual notebooks as opposed to the documents being part of the entire reel. Therefore, we extracted each individual notebook as a PDF from the PDF of the whole reel.
     * Motion Picture Catalog example: the PDFs had been previously scanned and prepared on RUCore, but we realized that most were scanned incorrectly. Therefore, before upload, the documents still required heavy quality checks using the legacy edition and editing.
-    * Outside Repository (OREP) example: These PDFs were not yet created, so we needed to create them by identifying the filename(s) of the corresponding jpeg images and combining the images together. We also wanted to add descriptive introductions to the document comprised of jpeg images, so we had to work through multiple tests and examples before our computer science specialist was able to create a script to combine the text (word documents) and jpegs in a manner that the frame size and quality of the jpeg images and descriptive word documents were adequately combined. 
+    * Outside Repository (OREP) example: These PDFs were not yet created, so we needed to create them by identifying the filename(s) of the corresponding jpeg images and combining the images together. We also wanted to add descriptive introductions to the document comprised of jpeg images, so we had to work through multiple tests and examples before our computer science specialist was able to create a script to combine the text (word documents) and jpegs in a manner that the frame size and quality of the jpeg images and descriptive word documents were adequately combined.
+ 
 2. State of the metadata: Are we creating a new metadata template or taking from what has already been written and expressed? Some considerations: 
     * Document filename: (while it can be edited in upload if desired) archive.org automatically fills the filename of the document being uploaded as the archive.org URL
-    * Descriptive text: For the document description, options include creating a new text to introduce each document (Microfilm Collection), copy and pasting straight from the legacy description (Notebook Collection, OREP), or creating a new descriptive based on a spreadsheet export of existing metadata (Patents and Motion Picture Catalogs). 
+    * Descriptive text: For the document description, options include creating a new text to introduce each document (Microfilm Collection), copy and pasting straight from the legacy description (Notebook Collection, OREP), or creating a new descriptive based on a spreadsheet export of existing metadata (Patents and Motion Picture Catalogs).
+ 
 3. Internet Archive stipulations: Knowing that we want to create collections and not just upload individual documents, we look ahead to the requirements of a collection put forth by Internet archive:  
 
 > Internet Archive provided guidelines: 
@@ -57,6 +60,8 @@ Preparing the documentation for upload to Internet Archive is dependent upon the
 
 > Internal document - the requirements and our TAEP decisions are tracked in this google sheet: 
 [https://docs.google.com/spreadsheets/d/10cST73Q2t-3lsphsLLMMBc2XP05jI4cE3wjz7_N4HDk/edit#gid=0](https://docs.google.com/spreadsheets/d/10cST73Q2t-3lsphsLLMMBc2XP05jI4cE3wjz7_N4HDk/edit#gid=0)
+
+
 
 
 
