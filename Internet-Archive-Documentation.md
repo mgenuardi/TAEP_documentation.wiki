@@ -52,9 +52,11 @@ Preparing the documentation for upload to Internet Archive is dependent upon the
     * Descriptive text: For the document description, options include creating a new text to introduce each document (Microfilm Collection), copy and pasting straight from the legacy description (Notebook Collection, OREP), or creating a new descriptive based on a spreadsheet export of existing metadata (Patents and Motion Picture Catalogs). 
 3. Internet Archive stipulations: Knowing that we want to create collections and not just upload individual documents, we look ahead to the requirements of a collection put forth by Internet archive:  
 
-> “Creating Collections - A Basic Guide” [https://help.archive.org/help/collections-a-basic-guide/](https://help.archive.org/help/collections-a-basic-guide/). 
+> Internet Archive provided guidelines: 
+“Creating Collections - A Basic Guide” [https://help.archive.org/help/collections-a-basic-guide/](https://help.archive.org/help/collections-a-basic-guide/). 
 
-> The requirements and our TAEP decisions are tracked in this google sheet: [https://docs.google.com/spreadsheets/d/10cST73Q2t-3lsphsLLMMBc2XP05jI4cE3wjz7_N4HDk/edit#gid=0](https://docs.google.com/spreadsheets/d/10cST73Q2t-3lsphsLLMMBc2XP05jI4cE3wjz7_N4HDk/edit#gid=0).
+> Internal document - the requirements and our TAEP decisions are tracked in this google sheet: 
+[https://docs.google.com/spreadsheets/d/10cST73Q2t-3lsphsLLMMBc2XP05jI4cE3wjz7_N4HDk/edit#gid=0].
 
 
 
