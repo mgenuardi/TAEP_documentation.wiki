@@ -109,6 +109,170 @@ Editable after upload: No
 
 * This is the URL link that will be used to access the individual document/digital object. Note that it automatically fills as the name of the file uploaded. This is NOT editable, and can only be used once. If edits need to be made to the document, it must be made within this page by using the “edit” option (explained more below). **If this URL is deleted, it can not be used again**.
 
+> Example: When uploading our first collection to Internet Archive, the Microfilm Collection, we decided on the file format (and therefore the URL identifier) for each PDF reel was to be _edisonmicrofilmREELno_, i.e. _edisonmicrofilm4_ ([https://archive.org/details/edisonmicrofilm4](https://archive.org/details/edisonmicrofilm4)). In trying to edit the PDF, MG deleted the already uploaded edisonmicrofilm3 URL. As it can not be retrieved, our current Reel 3 identifier is edisonmicrofilm003 ([https://archive.org/details/edisonmicrofilm003](https://archive.org/details/edisonmicrofilm003)). 
+> While may not affect a user browsing or arriving to the material via other search methods, it would affect a user who is familiar with the identifier pattern and wanted to type in the URL for this reel, only to find “edisonmicrofilm3” does not exist, and would not necessarily know to try “edisonmicrofilm003.”
+
+**Description**: 
+Required: Yes
+Editable after upload: Yes
+
+Text description of the object. This is editable after upload. **The text is searchable.**
+
+**Subject Tags**: 
+Required: Yes
+Editable after upload: Yes
+
+The metadata tags that make the object searchable across Internet Archive. Editable after upload. 
+Note that “Subject Tags” in the upload page are expressed under the “Topics” field on the page of the digital object (see screenshot below).  
+
+**Creator**:
+Required: No
+Editable after upload: Yes
+
+Creator of the document. We haven't traditionally used this field, but it shows up on the page below the Title, expressed as _“By: CREATOR VALUE.”_
+
+**Date**:
+Required: No
+Editable after upload: Yes
+ 
+Date of document. We haven’t traditionally used this field, although we have added dates to our text descriptions (example: Patents).
+
+**Collection**:
+Required: Yes
+Editable after upload: Yes, but may require communication with archive.org.
+
+* This field will automatically be filled as “Community Texts,” which uploads the document into the general pool of archive.org items. 
+* Archive.org will create the collection after upload, but the document will still exist in Community Texts or “additional_texts” unless altered.
+* If you are uploading to a collection that has already been created, you should be able to find it through the dropdown/search here.
+* The ability to change and edit the collection after upload has changed over the years that TAEP has been using Internet Archive (since 2019), so a general rule for the current state of this field is that it is possible to edit the collection by changing the value by editing it in the metadata profile, but some collection work may require communication with archive.org.
+
+**Test Item**: 
+Required: No
+Editable after upload: No
+
+![](http://dev-edison.rutgers.edu/wiki/2024wiki-IA-004.png)
+
+If this is marked as “Yes,” the uploaded item will only exist for 30 days and then be removed. This is helpful when we try different methods for new collections. 
+
+For example, when testing for OREP documents, we tried out various options such as uploading the document as individual jpegs and early iterations of our PDFs. I uploaded them with random URLs and marked them as “test items” in the title with the intention of deleting them later. However, I should have clicked “Test Item '' for this purpose, where it would have been automatically removed from the community pool eventually. 
+
+**Language**:
+Required: No
+Editable after upload: Yes
+
+We generally mark English.
+
+**License**:
+Required: No
+Editable after upload: Yes
+
+We generally add rights to our text descriptions, and do not use this field.
+
+
+***
+If I can figure out the table (below), insert here. If not, just delete)
+
+***
+
+
+_Screenshot identifying how and where the metadata is expressed on the webpage of an individual digital object:_
+
+
+![](http://dev-edison.rutgers.edu/wiki/2024wiki-IA-005.png)
+
+## D. Creating a Collection and Collection Metadata Profile
+
+While the user (TAEP) has autonomy in uploading individual digital objects, Internet Archive as an entity controls the creation of collections. As mentioned above, Internet Archive requires a minimum of 50 items/documents/digital objects in a collection. After 50 items are uploaded, you may email info@archive.org with the required information (see link below) and they will create the collection.
+
+> Internet Archive provided information,“Creating Collections - A Basic Guide” 
+[https://help.archive.org/help/collections-a-basic-guide/](https://help.archive.org/help/collections-a-basic-guide/)
+
+> Short script for/information to include in email: 
+Collection Request
+> 1. Title: _Title here_
+> 1. Description: _Collection Description here_
+> 1. Identifier: _ID for collection here_: This is the ID that will appear in the URL. For example, identifier "edison-mpc" = [https://archive.org/details/edison-mpc](https://archive.org/details/edison-mpc)
+> 1. Documents included: All of the documents that are to be within the collection. This can be a list of individual URL links, or it can be a query. For example, when we uploaded the motion picture catalogs, each digital object had a unique subject tag, "EdisonMPC." The collection request could then be one link, a query for subject tag EdisonMPC. 
+
+After the collection is created, the user (TAEP) can continue adding and managing the documents. Note that while documents can be added after a collection is created, we have generally uploaded all desired documents and then requested the collection be made at once.
+
+As with the individual documents, metadata can be edited or added to the collection. The main essential value is the collection description. 
+
+## Managing the Collection
+
+After digital objects are uploaded and a collection is created, the content should remain stable and accessible. 
+* Note that while there is generally autonomy to upload and edit items and collections, there are instances in which communication with representatives at Internet Archive is necessary or may be helpful. The email is: [info@archive.org](info@archive.org)
+* Once again, the process for managing the collection I have outlined here is for manually editing the items. We have successfully prepared and utilized the bulk edit method to automate the process of changing a field and/or value over multiple documents or even an entire collection. _This piece of information can be updated, edited, and/or removed according to the future workflow of IA management_
+
+_The Uploaded Object_: Below are screenshots that show an example of one completed and uploaded item. This uploaded digital object, Motion Picture Catalog V171, is part of the Motion Pictures Catalog Collection:
+
+Screenshot of URL and Image Viewer:
+
+![](http://dev-edison.rutgers.edu/wiki/2024wiki-IA-006.png)
+
+Screenshot of metadata profile and information at bottom of page (below image viewer).
+
+![](http://dev-edison.rutgers.edu/wiki/2024wiki-IA-007.png)
+
+1.	Actions to take as editor. Here, you will find the important “Edit” button if you wish to change or update the metadata or image of an individual item/digital object.
+2.	The metadata required/added upon initial upload, provided by TAEP (Title, Subject, Description, etc.). 
+3.	Automatically populated metadata from archive.org (generally technical and administrative)
+4.	Automatically populated download options from archive.org
+5.	The collections that the document is assigned to. This is the same as the “Collections” field in the metadata in space “2.” 
+6.	Uploaded by TAEP (our screenname), with a link to all of the documents uploaded by TAEP. 
+
+
+_Editing the metadata or the image_: To edit or update both the metadata fields/values or the image, go to the page of the item you would like to edit and click “Edit” (in Box1 in the screenshot above, zoomed in below). 
+
+![](http://dev-edison.rutgers.edu/wiki/2024wiki-IA-008.png)
+
+It will bring you to this page: 
+
+![](http://dev-edison.rutgers.edu/wiki/2024wiki-IA-009.png)
+
+**To update the metadata**, choose the box to the left, “I want to change the information (metadata) about my item.” 
+
+![](http://dev-edison.rutgers.edu/wiki/2024wiki-IA-010.png)
+
+This will bring you to a page in which you can manually change basic descriptive metadata, like the title or description. I have had success changing the collection in this page as well. The information you can change will be easy to type, and the automated fields that are not changeable will not be able to be edited. The screenshot provides the basic fields at the top of the page, but it continues further and you can explore and add additional fields within this editor. 
+
+![](http://dev-edison.rutgers.edu/wiki/2024wiki-IA-011.png)
+
+**To update the files (images)**, choose the box to the right, “I want to change the files in my item.” 
+
+![](http://dev-edison.rutgers.edu/wiki/2024wiki-IA-012.png)
+
+The file editor below will appear. I have used this when we noticed a mistake in our PDF and needed to edit and upload a new PDF. As we do not want to delete the whole URL and reupload with a new URL and re-do the metadata profile, you can delete the .pdf file from the editor here. Then, click the blue “Add a file” button, to add the updated PDF. It will take the usual time to process the image, but the document will be updated to the newer version.
+
+There may be more uses for the file editor, but the above mentioned is the only instance I have had to use it for. 
+
+![](http://dev-edison.rutgers.edu/wiki/2024wiki-IA-012.png)
+
+
+
+
+
+
+
+
+
+
+
+### Metadata Profile - Table - in progress
+This is the same as the list above, attempting to express it in tabular form -
+
+Field Name | Required? (Y/N) | Editable after upload? (Y/N
+) | Description/Note
+-- | -- | -- |
+Page Title | Y | Y |  The Title of the Document
+Page URL | Y | N | This is the URL link that will be used to access the individual document/digital object. Note that it automatically fills as the name of the file uploaded. This is NOT editable, and can only be used once. If edits need to be made to the document, it must be made within the metadata or the file viewer. If this URL is deleted, it can not be used again. 
+
+Navigation |   | Control the menu which appears on the site
+Resources | Items, Item sets | Set the filter which auto-selects the items associated with the site, as well as any particular item sets that are included outside of the item filter
+User permissions |   | Choose the user’s role for this particular site, separately from the role set for the internal system
+Theme | Edit theme settings | Choose the site’s theme and control any available theme settings
+Metadata Browse |   | Choose which metadata fields are clickable in the item metadata
+
 
 
 
