@@ -255,7 +255,20 @@ There may be more uses for the file editor, but the above mentioned is the only 
 
 ### A. Structure of Current Internet Archive Collections
 
-_insert table here_
+**Collection name** | edison-microfilm | edison-notebook | edison-patents | edison-mpc | edison-OREP 
+-- | -- | -- | -- | -- | --
+status | complete | complete | complete | complete | in process
+**URL**| [https://archive.org/details/edison-microfilm](https://archive.org/details/edison-microfilm) | [https://archive.org/details/edison-notebook](https://archive.org/details/edison-notebook) | [https://archive.org/details/edison-patent](https://archive.org/details/edison-patent) | [https://archive.org/details/edison-mpc](https://archive.org/details/edison-mpc) | not yet created  
+**Item identifier** | edisonmicrofilm# | taepnotebook-GLOC | edisonpatent# | edisonmpc-GLOC | edisonOREP-GLOC _subject to change_ 
+**Document Title** | Edison Microfilm Reel [reel number] | Edison Notebook [TAEP gloc] | Edison Patent [patent number] | Motion Picture Catalog [TAEP gloc] | to be decided
+**Item description, general format** | Standard introduction paragraph across all 288 reels +
+table of contents for individual reel | Legacy description (already created for each notebook) updated to edison digital | Formula created from metadata in excel spreadsheet. | Formula created from metadata in excel spreadsheet, plus note to see collection description for a note about sensitive content | to be decided
+**Subject/Topic** | EdisonMicrofilm; Thomas A. Edison Papers | EdisonNotebook; Thomas A. Edison Papers | EdisonPatent; Thomas A. Edison Papers | EdisonMPC; Thomas A. Edison Papers; Motion Picture | EdisonOREP; Thomas A. Edison Papers
+**Document Count in Collection**| 288 | 1,105 | 1,093 | 536 | not yet uploaded (roughly 100)
+**Additional Notes or Comments**| Note that there are 288 reels, but actually 289 documents that appear in this collection - 1 is a letter uploaded by BB in 2017. | Note that different document count between Omeka and IA has been observed and discussed. Omeka has 1052 items, while IA has 1,105. This appears to be due to the 57 notebooks that are “additional” to the Notebook collections, i.e. those documents that exist as notebooks but within other subcollections in the series notes, and a 4 other discrepancies on Omeka and not archive.org | | Note that 6 of the 536 documents are the PDFs of the full microfilm reels that the MPCs come from. Therefore, there are actually 530 individual MPCs. | 
+
+
+
 
 
 ### B. Mirroring Collections in Omeka-S
@@ -291,16 +304,7 @@ Field Name | Required? | Editable after upload? | Description/Note
 Page Title | Y | Y |  The Title of the Document
 Page URL | Y | N | This is the URL link that will be used to access the individual document/digital object. Note that it automatically fills as the name of the file uploaded. This is NOT editable, and can only be used once. If edits need to be made to the document, it must be made within the metadata or the file viewer. If this URL is deleted, it can not be used again. 
 
-Navigation |   | Control the menu which appears on the site
-Resources | Items, Item sets | Set the filter which auto-selects the items associated with the site, as well as any particular item sets that are included outside of the item filter
-User permissions |   | Choose the user’s role for this particular site, separately from the role set for the internal system
-Theme | Edit theme settings | Choose the site’s theme and control any available theme settings
-Metadata Browse |   | Choose which metadata fields are clickable in the item metadata
 
-
-Collection name | edison-microfilm | edison-notebook | edison-patents | edison-mpc | edison-OREP
--- | -- | -- | -- | -- | --
-status | complete | complete | complete | complete | in process
 
 
 
