@@ -266,7 +266,7 @@ _insert table here_
 The use of the IIIF manifest is one of the crucial connections between TAEP on Internet Archive and Omeka-S. When a document is uploaded to Internet Archive, a IIIF JSON manifest is automatically generated. We utilize this JSON link in the image viewer (Mirador) on the Omeka-S subsite. 
 
 > >  IA/IIIF Links:
-
+> >
 > >  * IA Blog post: [https://blog.archive.org/2023/09/18/making-iiif-official-at-the-internet-archive/](https://blog.archive.org/2023/09/18/making-iiif-official-at-the-internet-archive/)
 > > * IIIF Guide Page: [https://iiif.io/guides/guides/archive.org/](https://iiif.io/guides/guides/archive.org/)
 
