@@ -286,8 +286,7 @@ As noted in the table above, there are instances between archive.org and Omeka-S
 This is the same as the list above, attempting to express it in tabular form -
 
 
-Field Name | Required? (Y/N) | Editable after upload? (Y/N
-) | Description/Note
+Field Name | Required? | Editable after upload? | Description/Note
 -- | -- | -- | -- 
 Page Title | Y | Y |  The Title of the Document
 Page URL | Y | N | This is the URL link that will be used to access the individual document/digital object. Note that it automatically fills as the name of the file uploaded. This is NOT editable, and can only be used once. If edits need to be made to the document, it must be made within the metadata or the file viewer. If this URL is deleted, it can not be used again. 
