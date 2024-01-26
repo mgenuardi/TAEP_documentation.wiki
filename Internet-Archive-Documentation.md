@@ -267,8 +267,8 @@ The use of the IIIF manifest is one of the crucial connections between TAEP on I
 
 > IA/IIIF Links:
 
-> IA Blog post: [https://blog.archive.org/2023/09/18/making-iiif-official-at-the-internet-archive/](https://blog.archive.org/2023/09/18/making-iiif-official-at-the-internet-archive/)
-> IIIF Guide Page: [https://iiif.io/guides/guides/archive.org/](https://iiif.io/guides/guides/archive.org/)
+> * IA Blog post: [https://blog.archive.org/2023/09/18/making-iiif-official-at-the-internet-archive/](https://blog.archive.org/2023/09/18/making-iiif-official-at-the-internet-archive/)
+> * IIIF Guide Page: [https://iiif.io/guides/guides/archive.org/](https://iiif.io/guides/guides/archive.org/)
 
 
 
