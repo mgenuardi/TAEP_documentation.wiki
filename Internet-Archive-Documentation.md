@@ -282,7 +282,6 @@ As noted in the table above, there are instances between archive.org and Omeka-S
 
 
 
-
 ## Metadata Profile - Table - in progress
 This is the same as the list above, attempting to express it in tabular form -
 
