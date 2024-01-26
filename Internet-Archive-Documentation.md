@@ -12,7 +12,7 @@ Began to utilize Internet Archive (IA) in Fall 2019 as an effort to make the mic
 * To preserve and present the microfilm and other documents in a way that allows for engagement and discovery.
 
 ### B. Account and Login Info
-Email: info@taep.rutgers.edu
+Account Email: info@taep.rutgers.edu
 
 Password: taeptaep
 
@@ -70,15 +70,15 @@ Internet Archive requires 50 items to be uploaded in order to create a collectio
 
 1. Click UPLOAD in the top right corner of the screen. On the next screen, click the green “Upload Files” button.
 
-***SCREENSHOT01 HERE***
+![](http://dev-edison.rutgers.edu/wiki/2024wiki-IA-001.png)
 
 2. Next, choose the file to be uploaded. Files can be dragged and dropped into the gray square, or you can click the blue button to search for files. 
 
-***SCREENSHOT02 HERE***
+![](http://dev-edison.rutgers.edu/wiki/2024wiki-IA-002.png)
 
 3. Adding the file will automatically bring you to the upload screen to fill metadata and set preferences. 
 
-***SCREENSHOT03 HERE***
+![](http://dev-edison.rutgers.edu/wiki/2024wiki-IA-003.png)
 
 _Right hand of the screen: File Management_
 
