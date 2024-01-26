@@ -198,7 +198,7 @@ After the collection is created, the user (TAEP) can continue adding and managin
 
 As with the individual documents, metadata can be edited or added to the collection. The main essential value is the collection description. 
 
-## Managing the Collection
+## E. Managing the Collection
 
 After digital objects are uploaded and a collection is created, the content should remain stable and accessible. 
 * Note that while there is generally autonomy to upload and edit items and collections, there are instances in which communication with representatives at Internet Archive is necessary or may be helpful. The email is: [info@archive.org](info@archive.org)
