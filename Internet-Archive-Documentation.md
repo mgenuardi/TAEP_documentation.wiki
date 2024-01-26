@@ -12,7 +12,7 @@ Began to utilize Internet Archive (IA) in Fall 2019 as an effort to make the mic
 * To preserve and present the microfilm and other documents in a way that allows for engagement and discovery.
 
 ### B. Account and Login Info
-Email: mgenuardi@gmail.com
+Email: info@taep.rutgers.edu
 
 Password: taeptaep
 
