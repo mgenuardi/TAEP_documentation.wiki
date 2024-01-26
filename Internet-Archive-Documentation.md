@@ -298,6 +298,10 @@ Theme | Edit theme settings | Choose the site’s theme and control any availabl
 Metadata Browse |   | Choose which metadata fields are clickable in the item metadata
 
 
+Collection name | edison-microfilm | edison-notebook | edison-patents | edison-mpc | edison-OREP
+-- | -- | -- | -- | -- | --
+status | complete | complete | complete | complete | in process
+
 
 
 
