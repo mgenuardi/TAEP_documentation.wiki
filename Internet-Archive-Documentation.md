@@ -265,12 +265,19 @@ _insert table here_
 1. Use of Internet Archive for IIIF viewer
 The use of the IIIF manifest is one of the crucial connections between TAEP on Internet Archive and Omeka-S. When a document is uploaded to Internet Archive, a IIIF JSON manifest is automatically generated. We utilize this JSON link in the image viewer (Mirador) on the Omeka-S subsite. 
 
-> IA/IIIF Links:
+> >  IA/IIIF Links:
 
-> 
-* IA Blog post: [https://blog.archive.org/2023/09/18/making-iiif-official-at-the-internet-archive/](https://blog.archive.org/2023/09/18/making-iiif-official-at-the-internet-archive/)
+> >  * IA Blog post: [https://blog.archive.org/2023/09/18/making-iiif-official-at-the-internet-archive/](https://blog.archive.org/2023/09/18/making-iiif-official-at-the-internet-archive/)
+> > * IIIF Guide Page: [https://iiif.io/guides/guides/archive.org/](https://iiif.io/guides/guides/archive.org/)
 
-* IIIF Guide Page: [https://iiif.io/guides/guides/archive.org/](https://iiif.io/guides/guides/archive.org/)
+
+2. Metadata content should be the same, but may manifest differently
+* While the values of the descriptive and administrative metadata are the same between Omeka-S and Internet Archive, it is not always expressed in the same way. 
+* * Structure: Internet Archive dictates the fields they require and offer, and we utilize the fields in Omeka-S that best suit the needs of the documents specific to TAEP. Therefore, while the values are the same, there are instances in which the information is expressed differently. 
+* * Internal Decisions: Example in the Patent Collection - The dates used in the title for the descriptive text on Internet Archive is the date executed, whereas in the title on Omeka-S the date used in the title is the Date Issued  (Edison Patent 27493, [https://archive.org/details/edisonpatent273493](https://archive.org/details/edisonpatent273493) vs. [https://edisondigital.rutgers.edu/patents/document/PAT273493](https://edisondigital.rutgers.edu/patents/document/PAT273493))
+
+3. Document counts
+As noted in the table above, there are instances between archive.org and Omeka-S that the document count is not exactly the same, and those should be able to be explained. Otherwise, the document count between the two should be the same. 
 
 
 
