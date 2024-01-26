@@ -91,4 +91,27 @@ _Left hand of the screen: Metadata and Options_
 The white box to the left of the uploading screen is where you populate metadata and edit upload preferences. Those fields starred in red are required (title, URL, description, subject tags, collection), and the others are optional.
 
 
+### C. Metadata Profile for Individual Digital Objects
+
+A breakdown of the main metadata categories given during  upload is below, first listed and then in tabular form. A screenshot of how the field will appear on the digital object page is also provided. 
+
+> Internet Archive provided information about metadata fields: https://help.archive.org/help/uploading-a-basic-guide/
+
+**Page Title**: 
+Required: Yes
+Editable after upload: Yes
+
+* The title of the document.
+
+**Page URL**: 
+Required: Yes
+Editable after upload: No
+
+* This is the URL link that will be used to access the individual document/digital object. Note that it automatically fills as the name of the file uploaded. This is NOT editable, and can only be used once. If edits need to be made to the document, it must be made within this page by using the “edit” option (explained more below). **If this URL is deleted, it can not be used again**.
+
+
+
+
+
+
 
