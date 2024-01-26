@@ -4,7 +4,7 @@ testing testing
 
 ![](http://dev-edison.rutgers.edu/wiki/2022wiki-omeka-management13.png)
 
-## Introduction to TAEP Internet Archive Collections
+## I. Introduction to TAEP Internet Archive Collections
 
 ### A. Why Internet Archive?
 Began to utilize Internet Archive (IA) in Fall 2019 as an effort to make the microfilm edition of the Thomas A. Edison Papers permanently accessible, ensuring a long-term repository for documents.
@@ -42,7 +42,7 @@ Internet Archive screenname: TAEP
 
 ***
 
-## Instructions and Guidelines for Managing Collections on Internet Archive
+## II. Instructions and Guidelines for Managing Collections on Internet Archive
 
 ### A. Preparing Documents/Digital Objects
 Preparing the documentation for upload to Internet Archive is dependent upon the state of the collection. It is helpful to have an idea of the context and extent of the collection. Early process discussions include:
@@ -248,6 +248,7 @@ There may be more uses for the file editor, but the above mentioned is the only 
 
 ![](http://dev-edison.rutgers.edu/wiki/2024wiki-IA-012.png)
 
+***
 
 ## III. Edison Papers Internet Archive Collection Summary
 
