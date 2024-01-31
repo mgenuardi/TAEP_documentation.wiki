@@ -1,44 +1,37 @@
-testing testing 
-
-2024wiki-IA001
-
-![](http://dev-edison.rutgers.edu/wiki/2022wiki-omeka-management13.png)
-
-## I. Introduction to TAEP Internet Archive Collections
+## I. Introduction to Thomas A. Edison Papers Internet Archive Collections
 
 ### A. Why Internet Archive?
-Began to utilize Internet Archive (IA) in Fall 2019 as an effort to make the microfilm edition of the Thomas A. Edison Papers permanently accessible, ensuring a long-term repository for documents.
+The Thomas A. Edison Papers (TAEP) began to utilize Internet Archive (IA) in Fall 2019 as an effort to make its Microfilm Edition permanently accessible, ensuring a long-term repository for documents.
 * To provide an additional point of access for users searching for this material.
 * To preserve and present the microfilm and other documents in a way that allows for engagement and discovery.
 
-### B. Account and Login Info
-Account Email: info@taep.rutgers.edu
+### B. Logistics - Account and Login Info
+**Account Email**: info@taep.rutgers.edu
 
-Password: taeptaep
+**Password**: taeptaep
 
-Internet Archive screenname: TAEP
-* This is the name that displays on the document and collection pages attributing the uploader. Easily changeable in account settings and does not affect email. 
+**Internet Archive screenname**: TAEP
+* This is the name that displays on the document and collection pages attributing the uploader. Easily changeable in account settings and does not affect email.
 
 
-> Internet Archive provided information about usernames, email, and account settings: [ https://help.archive.org/help/accounts-a-basic-guide/]( https://help.archive.org/help/accounts-a-basic-guide/)
+> **Internet Archive provided information about usernames, email, and account settings**: [ https://help.archive.org/help/accounts-a-basic-guide/]( https://help.archive.org/help/accounts-a-basic-guide/)
 
 
 ### C. Notes and Terminology
 * "Internet Archive," "IA," and "archive.org" may be used interchangeably when referring to the digital repository.
-* As we are discussing historical documentation that has been microfilmed, digitized, and created as digital objects, just a clarifying note that I try to refer to the document uploaded to Internet Archive as a digital object, but document and item may be used interchangeably. Also document and digital object can refer to one singular document, such as a Notebook or Motion Picture catalog, or as a PDF representing an entire collection, such as with the OREP material. 
+* As we are discussing historical documentation that has been microfilmed, digitized, and created as digital objects, just a clarifying note that the document uploaded to Internet Archive can be referred to as a "digital object", "document" and/or "item" interchangeably. Also document and digital object can refer to one singular document (such as a Notebook or Motion Picture catalog) or as a PDF representing an entire collection (such as with the OREP material). 
 * Note that this document explains the manual process of uploading documents to Internet Archive. We have successfully done some bulk uploading and metadata editing through automated scripts and processes. The fundamentals of preparing the collection and assigning metadata still apply in both cases, but the processes will differ.
 
 ### D. Top Level Takeaways
 * Prepare before creating the collections:
-  * Decision-making in PDF creation (if relevant), 
-  * File-naming conventions, 
-  * Metadata standards, and document 
-  * Description aligned with the requirements of Internet Archive digital collections
+  * Decision-making in PDF creation (if relevant) 
+  * File-naming conventions 
+  * Metadata Profile and Description - use what has already been created? Create new? What aligns with the requirements of Internet Archive digital collections?
 * URL can only be used once, as it is the main unique identifier
-  * Much of the descriptive metadata and images/document PDFs can be edited or updated after upload
+  * While the URL cannot be changed or re-used, much of the descriptive metadata and images/document PDFs can be edited or updated after upload
 * Sensitive Content Note
-  * Some of our collections contain outdated and potentially harmful content. When overtly relevant, we have added notes on each individual document to guide users back to the collection description where we have a brief statement and hope to contextualize the documents within the larger collection and within the historical importance and research value of the collection. 
-  * This work is ongoing and evolving. It's important to be aware that we could have to deal with sensitive and/or problematic material that we add to Internet Archive. 
+  * Some of our collections contain documents with outdated views and/or otherwise harmful content. When overtly relevant, we have added notes on individual documents to guide users back to the collection description where we have a statement and hope to contextualize the documents within the historical importance and research value of the collection.
+  * However, this work is ongoing and evolving. It's important to be aware that there are documents that we have not identified with sensitive and/or problematic material interwoven in the documents that we add to Internet Archive, and we strive to deal with these in the most responsible way.
 
 ***
 
