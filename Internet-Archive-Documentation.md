@@ -282,7 +282,7 @@ status | complete | complete | complete | complete | in process
 
 ### B. Mirroring Collections in Omeka-S
 
-**Collection** | Omega link | IA Collection link 
+**Collection** | Omeka-S link | IA Collection link 
 -- | -- | -- | 
 Microfilm/Digital Edition | [https://edisondigital.rutgers.edu/series-notes](https://edisondigital.rutgers.edu/series-notes)  (_the link directs to the Digital Edition Series Notes_) | [https://archive.org/details/edison-microfilm](https://archive.org/details/edison-microfilm)
 Notebook Collection Subsite | [https://edisondigital.rutgers.edu/notebooks/home](https://edisondigital.rutgers.edu/notebooks/home) | [https://archive.org/details/edison-notebook](https://archive.org/details/edison-notebook)
