@@ -42,14 +42,15 @@ Preparing the documentation for upload to Internet Archive is dependent upon the
 
 1. State of the digital object(s): In some cases, we have to create the digital object(s) before uploading, while in other cases the digital objects could be generally ready for upload.
     * Notebook Collection example: The notebooks are a part of the microfilm collection, but we wanted to isolate the individual notebooks as opposed to the documents being part of the entire reel. Therefore, we extracted each individual notebook as a PDF from the PDF of the whole reel.
-    * Motion Picture Catalog example: the PDFs had been previously scanned and prepared on RUCore, but we realized that most were scanned incorrectly. Therefore, before upload, the documents still required heavy quality checks using the legacy edition and editing.
-    * Outside Repository (OREP) example: These PDFs were not yet created, so we needed to create them by identifying the filename(s) of the corresponding jpeg images and combining the images together. We also wanted to add descriptive introductions to the document comprised of jpeg images, so we had to work through multiple tests and examples before our computer science specialist was able to create a script to combine the text (word documents) and jpegs in a manner that the frame size and quality of the jpeg images and descriptive word documents were adequately combined.
+    * Motion Picture Catalog example: The PDFs had been previously scanned and prepared on RUCore, but we realized that most were scanned incorrectly. Therefore, before upload, the documents still required heavy quality checks against the legacy edition and PDF editing.
+    * Outside Repository (OREP) example: These PDFs were not yet created, so we needed to create them by identifying the filename(s) of the corresponding jpeg images and combining those jpeg images together. We also wanted to add descriptive introductions to the document comprised of jpeg images, so we had to work through multiple tests and examples before our computer science specialist was able to create a script to combine the text (word documents) and jpegs in a manner that the frame size and quality of the jpeg images and descriptive word documents were adequately combined.
+
  
 2. State of the metadata: Are we creating a new metadata template or taking from what has already been written and expressed? Some considerations: 
-    * Document filename: (while it can be edited in upload if desired) archive.org automatically fills the filename of the document being uploaded as the archive.org URL
-    * Descriptive text: For the document description, options include creating a new text to introduce each document (Microfilm Collection), copy and pasting straight from the legacy description (Notebook Collection, OREP), or creating a new descriptive based on a spreadsheet export of existing metadata (Patents and Motion Picture Catalogs).
+    * Document filename: (while it can be edited in upload if desired) archive.org automatically fills the filename of the document being uploaded as the archive.org URL. It also just helps for organizational purposes to have the filename of the document be the same as the link. 
+    * Descriptive text: For the document description, options include creating a new text to introduce each document (Microfilm Collection), copy and pasting straight from the legacy description (Notebook Collection), or creating a new description based on a spreadsheet export of existing metadata (Patents and Motion Picture Catalogs).
  
-3. Internet Archive stipulations: Knowing that we want to create collections and not just upload individual documents, we look ahead to the requirements of a collection put forth by Internet archive:  
+3. Internet Archive stipulations: Knowing that we want to create collections and not just upload individual documents, look ahead to the requirements of a collection put forth by Internet archive:  
 
 > Internet Archive provided guidelines: 
 “Creating Collections - A Basic Guide” [https://help.archive.org/help/collections-a-basic-guide/](https://help.archive.org/help/collections-a-basic-guide/). 
@@ -59,7 +60,7 @@ Preparing the documentation for upload to Internet Archive is dependent upon the
 
 ### B. Uploading Documents
 
-Internet Archive requires 50 items to be uploaded in order to create a collection. Therefore, digital objects must be uploaded individually first. The step-by-step instructions provided here assume a manual upload of one document at a time as opposed to bulk upload using an automated process. The instructions for that process are different, but the metadata profile is still relevant. 
+Internet Archive requires 50 items to be uploaded in order to create a collection. Therefore, digital objects must be uploaded individually first. The step-by-step instructions provided here assume a manual upload of one document at a time as opposed to bulk upload using an automated process. The instructions for that process are different, but the metadata profile (below) is still relevant. 
 
 1. Click UPLOAD in the top right corner of the screen. On the next screen, click the green “Upload Files” button.
 
@@ -162,16 +163,28 @@ Editable after upload: Yes
 We generally add rights to our text descriptions, and do not use this field.
 
 
-***
-If I can figure out the table (below), insert here. If not, just delete)
+## Metadata Profile - Table
+_A table of the metadata profile - the information above is expanded, this is a quick visual in tabular form: _
 
-***
+Field Name | Required? | Editable after upload? | Description/Note
+-- | -- | -- | -- 
+Page Title | Y | Y |  The Title of the Document
+Page URL | Y | N | URL link that will be used to access the individual document/digital object. If this URL is deleted, it can not be used again. 
+Description | Y | Y | Text description of the object. This is editable after upload. **The text is searchable.**
+Subject Tags | Y | Y | The metadata tags that make the object searchable across Internet Archive. 
+Creator | N | Y | Creator of the document. 
+Date | N | Y | Date of document.
+Collection | Y | Y | This will automatically be filled as “Community Texts,” which uploads the document into the general pool of archive.org items. Archive.org will create the collection after upload, but document will still exist in Community Texts or “additional_texts” unless altered. If you are uploading to a collection that has already been created, you should be able to find it through the dropdown/search here.
+Test Item | N | N | If this is marked as “Yes,” the uploaded item will only exist for 30 days and then be removed. This is helpful when we try different methods for new collections. 
+Language | N | N | We generally mark English. 
+License |N | N | We generally add rights to our text descriptions, and do not use this field.
 
 
 _Screenshot identifying how and where the metadata is expressed on the webpage of an individual digital object:_
 
-
 ![](http://dev-edison.rutgers.edu/wiki/2024wiki-IA-005.png)
+
+***
 
 ### D. Creating a Collection and Collection Metadata Profile
 
@@ -180,22 +193,23 @@ While the user (TAEP) has autonomy in uploading individual digital objects, Inte
 > Internet Archive provided information,“Creating Collections - A Basic Guide” 
 [https://help.archive.org/help/collections-a-basic-guide/](https://help.archive.org/help/collections-a-basic-guide/)
 
-> Short script for/information to include in email: 
-Collection Request
+> Points to include in email: 
+>Subject: Collection Request
+>Hello, I'd like to request a collection: 
 > 1. Title: _Title here_
 > 1. Description: _Collection Description here_
 > 1. Identifier: _ID for collection here_: This is the ID that will appear in the URL. For example, identifier "edison-mpc" = [https://archive.org/details/edison-mpc](https://archive.org/details/edison-mpc)
-> 1. Documents included: All of the documents that are to be within the collection. This can be a list of individual URL links, or it can be a query. For example, when we uploaded the motion picture catalogs, each digital object had a unique subject tag, "EdisonMPC." The collection request could then be one link, a query for subject tag EdisonMPC. 
+> 1. Documents included: All of the uploaded documents that are to be within the collection. This can be a list of individual URL links, or it can be a query. For example, when we uploaded the motion picture catalogs, each digital object had a unique subject tag, "EdisonMPC." The collection request could then be one link, a query for subject tag EdisonMPC. 
 
 After the collection is created, the user (TAEP) can continue adding and managing the documents. Note that while documents can be added after a collection is created, we have generally uploaded all desired documents and then requested the collection be made at once.
 
-As with the individual documents, metadata can be edited or added to the collection. The main essential value is the collection description. 
+As with the individual documents, metadata can be edited or added to the collection. 
 
 ### E. Managing the Collection
 
 After digital objects are uploaded and a collection is created, the content should remain stable and accessible. 
 * Note that while there is generally autonomy to upload and edit items and collections, there are instances in which communication with representatives at Internet Archive is necessary or may be helpful. The email is: [info@archive.org](info@archive.org)
-* Once again, the process for managing the collection I have outlined here is for manually editing the items. We have successfully prepared and utilized the bulk edit method to automate the process of changing a field and/or value over multiple documents or even an entire collection. _This piece of information can be updated, edited, and/or removed according to the future workflow of IA management_
+* Once again, the process for managing the collection outlined here is for manually editing the items, not for bulk metadata edit or document upload _This piece of information can be updated, edited, and/or removed according to the future workflow of IA management_
 
 _The Uploaded Object_: Below are screenshots that show an example of one completed and uploaded item. This uploaded digital object, Motion Picture Catalog V171, is part of the Motion Pictures Catalog Collection:
 
@@ -266,10 +280,17 @@ status | complete | complete | complete | complete | in process
 **Additional Notes or Comments**| Note that there are 288 reels, but actually 289 documents that appear in this collection - 1 is a letter uploaded by BB in 2017. | Note that different document count between Omeka and IA has been observed and discussed. Omeka has 1052 items, while IA has 1,105. This appears to be due to the 57 notebooks that are “additional” to the Notebook collections, i.e. those documents that exist as notebooks but within other subcollections in the series notes, and a 4 other discrepancies on Omeka and not archive.org | | Note that 6 of the 536 documents are the PDFs of the full microfilm reels that the MPCs come from. Therefore, there are actually 530 individual MPCs. | 
 
 
-
 ### B. Mirroring Collections in Omeka-S
 
-_insert table here_
+**Collection** | Omega link | IA Collection link 
+-- | -- | -- | 
+Microfilm/Digital Edition | [https://edisondigital.rutgers.edu/series-notes](https://edisondigital.rutgers.edu/series-notes) 
+_the link is to Digital Edition Series Notes_ | [https://archive.org/details/edison-microfilm](https://archive.org/details/edison-microfilm)
+Notebook Collection Subsite | [https://edisondigital.rutgers.edu/notebooks/home](https://edisondigital.rutgers.edu/notebooks/home) | [https://archive.org/details/edison-notebook](https://archive.org/details/edison-notebook)
+Motion Picture Catalog Subsite | [https://edisondigital.rutgers.edu/motion-picture-catalogs/home](https://edisondigital.rutgers.edu/motion-picture-catalogs/home) | [https://archive.org/details/edison-mpc](https://archive.org/details/edison-mpc)
+Patent Subsite | [https://edisondigital.rutgers.edu/patents/welcome](https://edisondigital.rutgers.edu/patents/welcome) | [https://archive.org/details/edison-patent](https://archive.org/details/edison-patent)
+
+***
 
 1. Use of Internet Archive for IIIF viewer
 The use of the IIIF manifest is one of the crucial connections between TAEP on Internet Archive and Omeka-S. When a document is uploaded to Internet Archive, a IIIF JSON manifest is automatically generated. We utilize this JSON link in the image viewer (Mirador) on the Omeka-S subsite. 
@@ -289,16 +310,6 @@ The use of the IIIF manifest is one of the crucial connections between TAEP on I
 As noted in the table above, there are instances between archive.org and Omeka-S that the document count is not exactly the same, and those should be able to be explained. Otherwise, the document count between the two should be the same. 
 
 
-
-
-## Metadata Profile - Table - in progress
-This is the same as the list above, attempting to express it in tabular form -
-
-
-Field Name | Required? | Editable after upload? | Description/Note
--- | -- | -- | -- 
-Page Title | Y | Y |  The Title of the Document
-Page URL | Y | N | This is the URL link that will be used to access the individual document/digital object. Note that it automatically fills as the name of the file uploaded. This is NOT editable, and can only be used once. If edits need to be made to the document, it must be made within the metadata or the file viewer. If this URL is deleted, it can not be used again. 
 
 
 
