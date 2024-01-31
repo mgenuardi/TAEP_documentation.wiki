@@ -284,8 +284,7 @@ status | complete | complete | complete | complete | in process
 
 **Collection** | Omega link | IA Collection link 
 -- | -- | -- | 
-Microfilm/Digital Edition | [https://edisondigital.rutgers.edu/series-notes](https://edisondigital.rutgers.edu/series-notes) 
-_the link is to Digital Edition Series Notes_ | [https://archive.org/details/edison-microfilm](https://archive.org/details/edison-microfilm)
+Microfilm/Digital Edition | [https://edisondigital.rutgers.edu/series-notes](https://edisondigital.rutgers.edu/series-notes)  (_the link directs to the Digital Edition Series Notes_) | [https://archive.org/details/edison-microfilm](https://archive.org/details/edison-microfilm)
 Notebook Collection Subsite | [https://edisondigital.rutgers.edu/notebooks/home](https://edisondigital.rutgers.edu/notebooks/home) | [https://archive.org/details/edison-notebook](https://archive.org/details/edison-notebook)
 Motion Picture Catalog Subsite | [https://edisondigital.rutgers.edu/motion-picture-catalogs/home](https://edisondigital.rutgers.edu/motion-picture-catalogs/home) | [https://archive.org/details/edison-mpc](https://archive.org/details/edison-mpc)
 Patent Subsite | [https://edisondigital.rutgers.edu/patents/welcome](https://edisondigital.rutgers.edu/patents/welcome) | [https://archive.org/details/edison-patent](https://archive.org/details/edison-patent)
