@@ -26,15 +26,16 @@
 
 
 ***
-The created PDF results in a familiar problem, that the page with metadata/text is a regular document size, whereas the size of the jpg images fluctuate, and generally appear much smaller. Because of this, we then go through another step of saving the PDF as "Scale to Fit": 
 
-* *Mac User* Close out of Adobe, and open merged PDF using the application Preview. In Preview, click "Print." Select option "Scale to Fit." Click "Save As" and save as PDF.
+* The created PDF results in a familiar problem, that the page with metadata/text is a regular document size, whereas the size of the jpg images fluctuate, and generally appear much smaller. Because of this, we then go through another step of saving the PDF as "Scale to Fit": 
+
+* [Mac User] Close out of Adobe, and open merged PDF using the application Preview. In Preview, click "Print." Select option "Scale to Fit." Click "Save As" and save as PDF.
 
 ***
 
 * After the PDF has been created and scaled, add the descriptive introduction (previously created as a word doc and saved as a PDF). These pages are 1) The Overarching collection and series info, 2) The item set description.
 
-*Check PDF for title info, order of items, issues with images, etc.
+* Check PDF for title info, order of items, issues with images, etc.
 
 ## Notes
 
