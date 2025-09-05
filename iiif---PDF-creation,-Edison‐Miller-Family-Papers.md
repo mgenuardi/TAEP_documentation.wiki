@@ -6,7 +6,7 @@
 
 * How to use it: Using a pdiiif generator (a website/interface supplied by IIIF community members), add the manifest link to the link box and press "generate PDF." The PDF will automatically download.
 
-* What did we use if for at TAEP: Creating PDFs of the Edison-Miller Family Papers Collections. At these point (sept.2025), 5 collections: 
+* What did we use if for at TAEP: Creating PDFs for each item set of the Edison-Miller Family Papers Collections. At these point (sept.2025), the item sets of 5 collections have been/are being created: 
 
 > 1-3. Family Papers Part III, IV, and V already exist within the Microfilm Edition, 
 
@@ -16,7 +16,7 @@
 
 ## TAEP Specific Process
 
-* Navigate to the item set to create in Omega. For Example, Edison Ford Winter Estate item set X104B1 (https://edisondigital.rutgers.edu/folder/X104B1-F), containing 13 individual items.
+* Navigate to the item set to create in Omeka. For Example, Edison Ford Winter Estate item set X104B1 (https://edisondigital.rutgers.edu/folder/X104B1-F), containing 13 individual items.
 
 * Click into the individual item to go its record. Click on the IIIF logo to copy the manifest. For example, the first item is X104B1A. Its manifest is: https://edisondigital.rutgers.edu/iiif/2/X104B1A/manifest
   
