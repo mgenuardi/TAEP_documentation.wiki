@@ -8,7 +8,8 @@ The Thomas A. Edison Papers (TAEP) began to utilize Internet Archive (IA) in Fal
 ### B. Logistics - Account and Login Info
 **Account Email**: info@taep.rutgers.edu
 
-**Password**: taeptaep2024
+**Password**: taeptaep2026
+updated 20250912 (outdated: taeptaep2024)
 
 **Internet Archive screenname**: TAEP
 * This is the name that displays on the document and collection pages attributing the uploader. Easily changeable in account settings and does not affect email.
